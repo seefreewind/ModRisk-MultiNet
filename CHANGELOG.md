@@ -1,5 +1,14 @@
 # Changelog
 
+## v1.0.4 — released (2026-12-09)
+
+- Added the exact 11-SNP omitted-axis sensitivity analysis: 30 exposure-by-outcome estimates, no direction changes, two nominal-significance changes and one FDR-status change.
+- Added Round 3.2 data-dictionary and reconstruction-status records.
+- Added ApoB GCST90013994 ancestry/provenance reconciliation.
+- Added covariance diagnostics for the six-exposure block, baseline/residual disease matrices and all 2,485 pair-local blocks.
+- Reproduced the sampling-error correlation estimate from 159,637 null variants with archived `mr.simss` source version 0.1.0 (commit `22439bb`).
+- No primary network estimate or strict-primary MVMR result changed.
+
 ## v1.0.3 — released (2026-11-25)
 
 - Replaced the provisional all-rights-reserved notice with CC BY 4.0 for project-authored code, documentation and derived outputs.
